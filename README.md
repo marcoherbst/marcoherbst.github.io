@@ -1,8 +1,8 @@
 # Marco Herbst's website
 
-The source for my personal website and blog: **[marcoherbst.com](http://marcoherbst.com)**
+The source for my personal website and blog: **[marcoherbst.com](https://marcoherbst.com)**
 
-It has an [about page](http://marcoherbst.com/about/) and a few posts on things I've found, remade or worked on: a chart of world cultural history, the UN Declaration of Human Rights, a sign from the Berlin border and the Malaria Museum.
+It has an [about page](https://marcoherbst.com/about/) and a few posts on things I've found, remade or worked on: a chart of world cultural history, the UN Declaration of Human Rights, a sign from the Berlin border and the Malaria Museum.
 
 The site is built with [Jekyll](https://jekyllrb.com), based on the [Jekyll Now](https://github.com/barryclark/jekyll-now) template, and hosted on GitHub Pages.
 
