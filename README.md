@@ -2,11 +2,13 @@
 
 The source for my personal website and blog: **[marcoherbst.com](https://marcoherbst.com)**
 
-It has an [about page](https://marcoherbst.com/about/) and a few posts on things I've found, remade or worked on: a chart of world cultural history, the UN Declaration of Human Rights, a sign from the Berlin border and the Malaria Museum.
+The home page (`index.html`) is a short letter, followed by pictures listed in `_data/things.yml`. Behind it are a few posts on things I've found, remade or worked on: a chart of world cultural history, the UN Declaration of Human Rights, a sign from the Berlin border and the Malaria Museum.
 
 The site is built with [Jekyll](https://jekyllrb.com), based on the [Jekyll Now](https://github.com/barryclark/jekyll-now) template, and hosted on GitHub Pages.
 
 ## Adding a post
+
+A new post does not show on the home page until you add it to `_data/things.yml`, with a picture in `images/home/`.
 
 To create a new post, follow these steps:
 

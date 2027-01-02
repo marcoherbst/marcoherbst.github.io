@@ -1,18 +1,28 @@
 ---
 layout: default
+home: true
 ---
 
-<div class="posts">
-  {% for post in site.posts %}
-    <article class="post">
+<div class="letter">
+  <h1>Hello, I’m Marco Herbst.</h1>
 
-      <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
+  <p>I’m co-founder of <a href="https://evercam.io/">Evercam</a> and before that, Jobs.ie.</p>
 
-      <div class="entry">
-        {{ post.excerpt }}
-      </div>
+  <p>Some friends and I are also working on a <a href="https://malariamuseum.com/">museum about malaria</a>. Have a look around.</p>
 
-      <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
-    </article>
-  {% endfor %}
+  <p>The easiest way to reach me is <a href="https://ie.linkedin.com/in/marcoherbst">LinkedIn</a>.</p>
 </div>
+
+<section>
+  <h2>Things</h2>
+
+  <div class="things">
+    {% for thing in site.data.things %}
+    <article>
+      <a href="{{ site.baseurl }}{{ thing.url }}" tabindex="-1" aria-hidden="true"><img src="{{ site.baseurl }}/images/home/{{ thing.image }}" width="900" height="675" alt=""></a>
+      <h3><a href="{{ site.baseurl }}{{ thing.url }}">{{ thing.title }}</a></h3>
+      <p>{{ thing.text }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
