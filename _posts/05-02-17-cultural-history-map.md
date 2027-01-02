@@ -3,7 +3,7 @@ layout: post
 title: Chronological Chart of World Cultural History
 ---
 
-This is a remake of a beautiful chart I found in Tokyo.
+This is a remake of a chart I found in Tokyo.
 
 ![Cultural History](/images/cultural-map/Cultural-history-exp.svg)
 

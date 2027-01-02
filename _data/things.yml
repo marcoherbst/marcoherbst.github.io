@@ -1,6 +1,6 @@
 # The pictures on the home page, in order. Images live in images/home/ (4:3, about 900px wide).
 - title: A chart of world cultural history
-  text: A remake of a beautiful chart I found in Tokyo.
+  text: A remake of a chart I found in Tokyo.
   image: chart.jpg
   url: /cultural-history-map/
 - title: A sign from the Berlin border
