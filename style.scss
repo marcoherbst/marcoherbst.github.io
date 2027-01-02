@@ -68,9 +68,8 @@ h1 {
   font-size: 20px;
   font-size: clamp(20px, 1.9vw, 25px);
   p { margin: 0 0 26px; text-wrap: pretty; }
+  p:last-child { margin-bottom: 0; }
 }
-
-.signature { width: 240px; width: clamp(240px, 27vw, 340px); margin: 40px 0 0; }
 
 section {
   margin-top: 56px;
